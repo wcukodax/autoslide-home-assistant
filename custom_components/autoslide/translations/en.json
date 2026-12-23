@@ -1,0 +1,66 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to Autoslide",
+        "description": "How do you sign in to the Autoslide app?",
+        "menu_options": {
+          "password": "Email and password",
+          "browser": "Sign in with Apple"
+        }
+      },
+      "password": {
+        "title": "Email and password",
+        "description": "Use the same email and password as the Autoslide app. Your password is used once to sign in and is not saved.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "browser": {
+        "title": "Sign in with Apple",
+        "description": "Use a computer for this, and read all the steps first.\n\n1. [Open the Autoslide sign-in page]({url}) and choose **Continue with Apple**.\n2. When you land on a page that starts with aus-prd-web.unikey.com, **copy the whole address from the address bar right away**. The page moves on after about 10 seconds.\n3. Paste it below within a few minutes.\n\nThe address is a one-time key to your door. Do not share it with anyone.",
+        "data": {
+          "address": "Address you copied"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Autoslide did not accept that email and password. Check them in the Autoslide app before trying again.",
+      "cannot_connect": "Could not reach the Autoslide service. Try again in a few minutes.",
+      "login_blocked": "Autoslide wants an extra step that Home Assistant cannot do. Sign in once at aus-prd-web.unikey.com, then try again here.",
+      "no_doors": "Signed in, but there are no doors on this account.",
+      "unknown": "Something unexpected went wrong. Details are in the Home Assistant log.",
+      "bad_link": "That address does not have the sign-in code in it. Open the link again, sign in, and copy the address as soon as the page appears.",
+      "link_expired": "That address has expired or was already used. Open the link again and copy the new one."
+    },
+    "abort": {
+      "already_configured": "This Autoslide account is already set up.",
+      "reauth_successful": "Signed in again.",
+      "wrong_account": "That is a different Autoslide account. Use the one you set up first."
+    }
+  },
+  "entity": {
+    "cover": {
+      "door": {
+        "name": "Door"
+      }
+    },
+    "select": {
+      "mode": {
+        "name": "Mode",
+        "state": {
+          "auto": "Auto",
+          "hold_open": "Hold open",
+          "pet": "Pet",
+          "secure": "Secure (locked)"
+        }
+      }
+    },
+    "switch": {
+      "hold_open": {
+        "name": "Hold open"
+      }
+    }
+  }
+}
